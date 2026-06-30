@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5d0005/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5d0005/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清無英真童合遊內變玉經
+  date: '2015-08-29 00:59:07.235573'
+  source:
+    repository: kanripo
+    path: KR5d0005
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5d0005_000-HFL.yaml, hash: 'sha256:efc452955864e17beaad960bbea7da95b9272aeb3ea3b42ceebfae78ab7e6049'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5d0005_000-HFL.markers.yaml, hash: 'sha256:af7ac35766da2bc778b1cdf3d4947d2c1494f4e17b1b8f473ef7b8bd61710f92'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5d0005_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 783
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:7feb6f81c4995d9d470f6a39beaf340ce3d36ca736bf0ffd8ec8c6d12724ebaf
